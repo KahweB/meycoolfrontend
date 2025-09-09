@@ -17,7 +17,7 @@ export default function HomePage() {
   // API'den veri çek
   const fetchData = async () => {
     try {
-      const res = await axios("http://localhost:5068/api/getlastsix");
+      const res = await fetch("http://localhost:5068/api/getlastsix");
       const json = await res.json();
 
       if (Array.isArray(json)) {
